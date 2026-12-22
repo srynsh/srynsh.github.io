@@ -699,6 +699,13 @@ img.paper-img {
   object-fit: contain;
 }
 
+/* Stand-in tile for papers that don't have a figure yet */
+.paper-img-placeholder {
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-size: 2rem;
+}
+
 .paper-content {
   flex: 1;
 }
